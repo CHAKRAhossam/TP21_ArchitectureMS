@@ -9,6 +9,11 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+/**
+ * REST API Controller for Client management
+ * Part of the Spring Cloud microservices architecture
+ * @author CHAKRA Hossam
+ */
 @RestController
 @RequestMapping("api/client")
 public class ClientController {
